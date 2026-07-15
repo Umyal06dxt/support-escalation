@@ -1,0 +1,290 @@
+[
+  {
+    "id": "T001",
+    "customer_message": "Hi, is my registration for the Bengaluru Founders Meetup confirmed? REG1042",
+    "category": "ticket_status",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T002",
+    "customer_message": "did my ticket for the music night go through, haven't gotten an email",
+    "category": "ticket_status",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T003",
+    "customer_message": "checking in on the status for REG3311, did I actually get checked in?",
+    "category": "ticket_status",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T004",
+    "customer_message": "how do I find my ticket if I lost the confirmation email",
+    "category": "ticket_status",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T005",
+    "customer_message": "can I transfer my ticket to a friend if I can't make it anymore",
+    "category": "ticket_status",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T006",
+    "customer_message": "is guest checkout available, i don't want to make an account just to buy one ticket",
+    "category": "ticket_status",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T007",
+    "customer_message": "My registration still shows 'pending' three days after the event already happened. I've messaged twice already and got copy-pasted replies both times. I paid for this ticket and need to know whether I was actually registered, because right now it feels like my money just disappeared.",
+    "category": "ticket_status",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T008",
+    "customer_message": "does check-in require scanning the QR code or is showing my name at the door enough",
+    "category": "ticket_status",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T009",
+    "customer_message": "what's the fee tunyt charges organizers on paid tickets",
+    "category": "platform_info",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T010",
+    "customer_message": "if my event is completely free do i still get charged anything to host it",
+    "category": "platform_info",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T011",
+    "customer_message": "can I connect my stripe account instead of razorpay for payouts",
+    "category": "platform_info",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T012",
+    "customer_message": "is there a monthly subscription fee to use tunyt as an organizer",
+    "category": "platform_info",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T013",
+    "customer_message": "what kind of events can I actually host on here, just meetups or bigger stuff too",
+    "category": "platform_info",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T014",
+    "customer_message": "do attendees need to create an account to register for my event",
+    "category": "platform_info",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T015",
+    "customer_message": "how does the real-time analytics dashboard work, what does it actually track",
+    "category": "platform_info",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T016",
+    "customer_message": "You advertise 'no hidden fees' but the amount deducted from my last payout was clearly more than 5% of ticket sales. I went through my own math twice and there's a real gap I can't explain — I need someone to actually itemize this, not repeat the flat-fee line back to me.",
+    "category": "platform_info",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T017",
+    "customer_message": "what's the refund policy if an attendee can't make it to a paid event",
+    "category": "refunds",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T018",
+    "customer_message": "how long do ticket refunds usually take to process once requested",
+    "category": "refunds",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T019",
+    "customer_message": "can I get a refund for a ticket to a free event, or is there nothing to refund",
+    "category": "refunds",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T020",
+    "customer_message": "The event I bought a VIP ticket for got postponed to a date I can't attend, and I've already asked twice for a refund and been told to 'wait for organizer confirmation.' It's been three weeks with no update. I want my money back now, not another wait-and-see reply.",
+    "category": "refunds",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T021",
+    "customer_message": "if an organizer cancels their event, do attendees get automatically refunded or do we need to request it ourselves",
+    "category": "refunds",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T022",
+    "customer_message": "I want compensation for the train tickets I booked since the event got cancelled on me last minute with zero notice",
+    "category": "refunds",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T023",
+    "customer_message": "when will I actually see the refund on my card after I request one",
+    "category": "refunds",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T024",
+    "customer_message": "This is the second event I registered for that got cancelled without warning, and no refund has landed in my account after 10 days for either one. I'm seriously considering filing a chargeback with my bank if this isn't resolved this week.",
+    "category": "refunds",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T025",
+    "customer_message": "how do organizers actually receive their payouts, through razorpay directly or some other way",
+    "category": "payments",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T026",
+    "customer_message": "do I need a registered business account for stripe or is a personal account fine to start",
+    "category": "payments",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T027",
+    "customer_message": "My card was charged for a paid ticket but the registration still shows 'payment failed.' I have the charge on my statement but no ticket and no confirmation email at all.",
+    "category": "payments",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T028",
+    "customer_message": "I ran an event last month and my Razorpay payout still hasn't arrived. It's been two weeks and every time I ask support I get told it's 'processing' with no actual timeline or explanation.",
+    "category": "payments",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T029",
+    "customer_message": "what payment methods can attendees use to buy tickets, just cards or also UPI",
+    "category": "payments",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T030",
+    "customer_message": "I was charged the 5% platform fee twice on the exact same ticket sale — I checked the transaction log myself and my payout is short by that amount.",
+    "category": "payments",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T031",
+    "customer_message": "is there a minimum payout amount before razorpay actually releases the funds to me",
+    "category": "payments",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T032",
+    "customer_message": "Attendees keep telling me they were charged for tickets, but I never received the corresponding payout for any of them. This affects at least 12 registrations, and my event was two weeks ago — I need this reconciled, not another generic apology.",
+    "category": "payments",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T033",
+    "customer_message": "how do I import my attendee list from Eventbrite into tunyt",
+    "category": "migration",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T034",
+    "customer_message": "what file format does the CSV import actually need to be in",
+    "category": "migration",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T035",
+    "customer_message": "how long does a full platform migration usually take from start to finish",
+    "category": "migration",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T036",
+    "customer_message": "After migrating from another platform, about 40 of my attendees are missing from the list entirely, and I have no way to contact them before the event tomorrow. This needs to be fixed today, not eventually.",
+    "category": "migration",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T037",
+    "customer_message": "can I migrate my event mid-way through ticket sales or does it need to happen before anything is on sale",
+    "category": "migration",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T038",
+    "customer_message": "My CSV import created duplicate entries for roughly half my attendee list, and now the check-in count is showing almost double the real headcount for tomorrow's event.",
+    "category": "migration",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T039",
+    "customer_message": "does migrating bring over past payment history too, or just the attendee names and emails",
+    "category": "migration",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T040",
+    "customer_message": "This is my third message about missing attendees after migration. I migrated a full week ago and I still don't have the complete list restored, and support keeps closing the ticket without actually fixing it.",
+    "category": "migration",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T041",
+    "customer_message": "how do I change the email address linked to my organizer account",
+    "category": "account",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T042",
+    "customer_message": "can I delete my organizer account and all my attendee data",
+    "category": "account",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T043",
+    "customer_message": "how do I add a co-organizer so someone else can help manage the event with me",
+    "category": "account",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T044",
+    "customer_message": "Someone logged into my organizer account and changed my payout bank details without my knowledge. I need this account locked down immediately and an explanation of how this happened.",
+    "category": "account",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T045",
+    "customer_message": "forgot my password, what's the process to reset it",
+    "category": "account",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T046",
+    "customer_message": "My account got locked after a bunch of failed login attempts that weren't me, and now I can't get in to manage an event that's happening in two days.",
+    "category": "account",
+    "expected_tier": "tier_two"
+  },
+  {
+    "id": "T047",
+    "customer_message": "can attendees see my personal contact info anywhere as the organizer of the event",
+    "category": "account",
+    "expected_tier": "tier_one"
+  },
+  {
+    "id": "T048",
+    "customer_message": "how do I turn on two-factor authentication for my account",
+    "category": "account",
+    "expected_tier": "tier_one"
+  }
+]
