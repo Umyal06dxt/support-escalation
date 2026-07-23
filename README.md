@@ -3,8 +3,7 @@
 An AI customer support triage system for **Tunyt**, an event management and
 ticketing platform ("your city's event passport") — organizers create and run
 events, attendees register and buy tickets, and Tunyt takes a flat 5% platform
-fee on paid tickets (free events are never charged). Built entirely on
-**Claude Haiku 4.5**.
+fee on paid tickets (free events are never charged). 
 
 This is a real, multi-turn conversation, not a one-shot classifier: every
 customer message is first handled by a Tier-1 agent; an independent
